@@ -1,0 +1,48 @@
+# ── Rust / Cargo ──────────────────────────────────────────────────────────────
+target/
+src-tauri/target/
+
+# ── Node / npm ────────────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-error.log
+
+# ── Vite / build output ───────────────────────────────────────────────────────
+dist/
+dist-ssr/
+*.local
+
+# ── Tauri bundle output ───────────────────────────────────────────────────────
+src-tauri/target/release/bundle/
+src-tauri/gen/
+
+# ── OS generated ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# ── IDE / editors ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+
+# ── Environment / secrets ─────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Svelte / Vite cache ───────────────────────────────────────────────────────
+.svelte-kit/
+.vite/
+
+# ── Tauri dev keys (auto-generated, not for commit) ──────────────────────────
+src-tauri/.tauri/
